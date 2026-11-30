@@ -1,0 +1,2 @@
+data_ingestion:
+  data_path : "https://raw.githubusercontent.com/Tuhin-Das93/Datasets/refs/heads/main/spam.csv"

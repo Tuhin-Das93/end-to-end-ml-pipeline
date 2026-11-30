@@ -1,0 +1,4 @@
+2026-11-30 20:03:21,790 - model_evaluation - DEBUG - Model loaded from ./models/model.pkl
+2026-11-30 20:03:21,808 - model_evaluation - DEBUG - Data loaded from ./data/processed/test_tfidf.csv
+2026-11-30 20:03:21,839 - model_evaluation - DEBUG - Model evaluation metrics calculated
+2026-11-30 20:03:21,841 - model_evaluation - DEBUG - Metrics saved to reports/metrics.json

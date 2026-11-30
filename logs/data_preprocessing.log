@@ -1,0 +1,10 @@
+2026-11-30 20:00:53,834 - data_preprocessing - DEBUG - Data loaded properly
+2026-11-30 20:00:53,834 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2026-11-30 20:00:53,892 - data_preprocessing - DEBUG - Target column encoded
+2026-11-30 20:00:53,895 - data_preprocessing - DEBUG - Duplicates removed
+2026-11-30 20:01:37,066 - data_preprocessing - DEBUG - Text column transformed
+2026-11-30 20:01:37,067 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2026-11-30 20:01:37,068 - data_preprocessing - DEBUG - Target column encoded
+2026-11-30 20:01:37,069 - data_preprocessing - DEBUG - Duplicates removed
+2026-11-30 20:01:49,131 - data_preprocessing - DEBUG - Text column transformed
+2026-11-30 20:01:49,147 - data_preprocessing - DEBUG - Processed data saved to ./data\interim
